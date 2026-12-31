@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 48px 20px;
+  font-family: Inter, Arial, sans-serif;
+  color: #111827;
+  background: #F3F4F6;
+}
+
+/* ===== Điện thoại (mặc định) ===== */
+.ungDung {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 50%;
+  margin: 0 auto;
+  padding: 24px 20px;
+  background: #FFFFFF;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  align-items: center;
+  justify-content: center;
+}
+
+.tieuDe {
+  font-size: 24px;
+}
+
+.bieuMau {
+  display: flex;
+  gap: 8px;
+  max-width: 100%;
+}
+
+.oNhap {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  padding: 0 14px;
+  font: inherit;
+  font-size: 15px;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+}
+
+.oNhap::placeholder {
+  color: #6B7280;
+}
+
+.nutThem {
+  width: 80px;
+  height: 44px;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  color: #FFFFFF;
+  background: #4F46E5;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.nutThem:hover {
+  background: #4338CA;
+}
+
+.danhSach {
+  list-style: none;
+}
+
+.viecCanLam {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.oDanhDau {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  accent-color: #4F46E5;
+  cursor: pointer;
+}
+
+.noiDung {
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+/* Tích vào ô thì chữ tự gạch ngang, không cần JavaScript */
+.oDanhDau:checked + .noiDung {
+  color: black;
+  text-decoration: line-through;
+}
+
+.nutXoa {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  font-size: 20px;
+  color: #6B7280;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.nutXoa:hover {
+  color: #DC2626;
+  background: #FEE2E2;
+}
+
+.thongBaoTrong {
+  padding: 32px 0;
+  font-size: 15px;
+  text-align: center;
+  color: #6B7280;
+}
+
+.soViecConLai {
+  font-size: 13px;
+  font-weight: 500;
+  color: #6B7280;
+}
+
+/* ===== Tablet ===== */
+@media (min-width: 600px) {
+  body {
+    padding: 80px 32px;
+  }
+
+  .ungDung {
+    max-width: 300px;
+    padding: 32px;
+  }
+
+  .tieuDe {
+    font-size: 28px;
+  }
+}
+
+/* ===== Máy tính ===== */
+@media (min-width: 1024px) {
+  body {
+    padding-top: 120px;
+  }
+
+  .ungDung {
+    max-width: 520px;
+  }
+}

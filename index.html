@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Việc cần làm</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="ungDung">
+    <h1 class="tieuDe">Việc cần làm</h1>
+
+    <form class="bieuMau" id="bieuMauThem">
+      <input class="oNhap" id="oNhapViec" type="text" placeholder="Nhập việc mới..." aria-label="Việc mới">
+      <button class="nutThem" id="nutThem" type="submit">Thêm</button>
+    </form>
+
+    <ul class="danhSach" id="danhSachViec">
+      <li class="viecCanLam viecMau">
+        <input class="oDanhDau" type="checkbox" aria-label="Đánh dấu hoàn thành" checked>
+        <span class="noiDung">Học các thẻ HTML cơ bản</span>
+        <button class="nutXoa" type="button" aria-label="Xóa việc">&times;</button>
+      </li>
+      <li class="viecCanLam viecMau">
+        <input class="oDanhDau" type="checkbox" aria-label="Đánh dấu hoàn thành">
+        <span class="noiDung">Luyện CSS Flexbox</span>
+        <button class="nutXoa" type="button" aria-label="Xóa việc">&times;</button>
+      </li>
+      <li class="viecCanLam viecMau">
+        <input class="oDanhDau" type="checkbox" aria-label="Đánh dấu hoàn thành">
+        <span class="noiDung">Viết hàm thêm việc bằng JavaScript</span>
+        <button class="nutXoa" type="button" aria-label="Xóa việc">&times;</button>
+      </li>
+    </ul>
+
+    <!-- Khi danh sách trống, dùng JavaScript bỏ thuộc tính hidden -->
+    <p class="thongBaoTrong" id="thongBaoTrong" hidden>Chưa có việc nào</p>
+
+    <p class="soViecConLai" id="soViecConLai">Còn 2 việc</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
